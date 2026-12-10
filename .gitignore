@@ -1,0 +1,43 @@
+# Swift / SwiftPM
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.swp
+
+# Build output and binaries (rebuilt by install.sh)
+bin/
+*.dSYM
+*.dSYM.zip
+*.profraw
+*.profdata
+
+# Secrets and local config
+wizq.json
+wizq.cohere.json
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Logs and backups
+*.log
+*.bak
+
+# Third-party clones and private prompt files
+ref/
+GEMINI.md
+CLAUDE.md
+
+# Editor and tool state
+.claude/
+.cursor/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db

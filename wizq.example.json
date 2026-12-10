@@ -1,0 +1,20 @@
+{
+  "provider": "gemini",
+  "apiKeys": [
+    "PUT_YOUR_GEMINI_API_KEY_HERE"
+  ],
+  "model": "gemini-2.5-flash",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models",
+  "cropWidth": 900,
+  "cropHeight": 780,
+  "blinkOnMs": 400,
+  "blinkOffMs": 350,
+  "hapticIntensity": 5,
+  "hapticGapMs": 550,
+  "badgeFontSize": 7,
+  "badgeColor": "secondary",
+  "badgeDurationSec": 4.0,
+  "holdSeconds": 0.28,
+  "fourFingerHoldSeconds": 0.25,
+  "verbose": true
+}

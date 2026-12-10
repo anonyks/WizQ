@@ -29,7 +29,7 @@ macOS 14+, Swift 5 (Xcode CLT), provider API key, and Accessibility / Input Moni
 ## Install
 
 ```zsh
-git clone <repository-url> WizQ && cd WizQ && ./install.sh
+git clone https://github.com/anonyks/WizQ.git && cd WizQ && ./install.sh
 ```
 
 Builds `bin/wizq`, creates `wizq.json` from `wizq.example.json`, links `wizq`, and runs `--setup`.

@@ -36,17 +36,9 @@ Builds `bin/wizq`, creates `wizq.json` from `wizq.example.json`, links `wizq`, a
 
 ## Configuration
 
-Run `wizq --config` (never commit `wizq.json`):
+Run `wizq --config` to edit `wizq.json` (never commit it; see `wizq.example.json` for all fields).
 
-| Option | Description |
-|---|---|
-| `provider`, `model` | `gemini`, `openai`, `anthropic`, `openrouter`, `cohere`, or `ollama` + model |
-| `apiKeys` | Keys for rotation and failover |
-| `cropWidth`, `cropHeight` | Cursor capture box (px) |
-| `blinkOnMs`, `blinkOffMs` | Caps Lock blink timing (ms) |
-| `hapticIntensity`, `hapticGapMs` | Trackpad strength (`1-6`) and tap gap (ms) |
-| `badgeFontSize`, `badgeColor`, `badgeDurationSec` | Menu bar size (`pt`), color (name/`#RRGGBB`), timeout (s) |
-| `holdSeconds`, `fourFingerHoldSeconds` | Hold duration (s) for key and trackpad triggers |
+Set `provider`, `model`, and `apiKeys` at minimum. Everything else (capture size, trigger timing, feedback style) has a sane default.
 
 ## Usage
 
